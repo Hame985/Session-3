@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "kxnujAllOVk=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\hamed_2\\source\\repos\\session_route_3\\session_route_3\\session_route_3.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\hamed_2\\.nuget\\packages\\microsoft.dotnet.ilcompiler\\8.0.23\\microsoft.dotnet.ilcompiler.8.0.23.nupkg.sha512",
+    "C:\\Users\\hamed_2\\.nuget\\packages\\microsoft.net.illink.tasks\\8.0.23\\microsoft.net.illink.tasks.8.0.23.nupkg.sha512",
+    "C:\\Users\\hamed_2\\.nuget\\packages\\runtime.win-x64.microsoft.dotnet.ilcompiler\\8.0.23\\runtime.win-x64.microsoft.dotnet.ilcompiler.8.0.23.nupkg.sha512"
+  ],
+  "logs": []
+}
